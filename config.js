@@ -1,0 +1,5 @@
+const SUPABASE_URL = 'https://ivqmsyjipgjowlskdrqd.supabase.co';
+const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml2cW1zeWppcGdqb3dsc2tkcnFkIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3ODQ5MjU1OSwiZXhwIjoyMDk0MDY4NTU5fQ.8SVkjpdW9qgvUiPifZmS1FLNtvCBh5cAg4omu76ueC0';
+
+const TELEGRAM_TOKEN = '8666033712:AAHtU6JUwnNazd6rwtn_Tkji4uA1A2cib70';
+const TELEGRAM_CHAT_ID = '8332045426';
